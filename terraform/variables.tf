@@ -9,12 +9,6 @@ variable "repository_description" {
   default     = "An example repository created with Terraform"
 }
 
-variable "repository_private" {
-  description = "Should GitHub be private"
-  type        = bool
-  default     = false
-}
-
 variable "repository_visibility" {
   description = "The GitHub repository visibility"
   type        = string
